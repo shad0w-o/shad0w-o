@@ -1,12 +1,8 @@
-<div align="center">
-
 ```
 hey, I'm Ankababu
 ```
 
 [`ankababu.me`](https://ankababu.me)
-
-</div>
 
 ---
 
@@ -19,20 +15,11 @@ Oh, almost forgot, I use Arch btw ;)
 
 <br>
 
-<div align="center">
-
-**Languages**
-![JavaScript](https://skillicons.dev/icons?i=js) ![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=python) ![Go](https://skillicons.dev/icons?i=go) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
-
-**Frameworks & Libraries**
-![React](https://skillicons.dev/icons?i=react) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![TailwindCSS](https://skillicons.dev/icons?i=tailwind)
-
-**Databases**
-![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![Redis](https://skillicons.dev/icons?i=redis)
-
-**Tools & Platforms**
-![Git](https://skillicons.dev/icons?i=git) ![Docker](https://skillicons.dev/icons?i=docker) ![Linux](https://skillicons.dev/icons?i=linux) ![IntelliJ](https://skillicons.dev/icons?i=idea)
-
-</div>
+| | |
+|---|---|
+| `Languages` | <img src="https://skillicons.dev/icons?i=js" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=java" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=go" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css" width="40"/> |
+| `Frameworks & Libraries` | <img src="https://skillicons.dev/icons?i=react" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" width="40"/> |
+| `Databases` | <img src="https://skillicons.dev/icons?i=postgres" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redis" width="40"/> |
+| `Tools & Platforms` | <img src="https://skillicons.dev/icons?i=git" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=idea" width="40"/> |
 
 <br>
