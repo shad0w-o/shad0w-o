@@ -1,25 +1,36 @@
-```
+<pre>
 hey, I'm Ankababu
-```
+</pre>
 
 [`ankababu.me`](https://ankababu.me)
 
 ---
 
-```
+<pre>
 I'm a cse student trying to get better at backend systems and full-stack development.
-i wanna get into low-level programming and inference engineering next.
-Recently, i've been getting into ctf challenges.
-Oh, almost forgot, I use Arch btw ;)
-```
+I wanna get into low-level programming and inference engineering next.
+Recently, I've been getting into CTF challenges.
+Oh, almost forgot, I use Arch btw ;) 
+</pre>
 
-<br>
+<pre>
+Languages <img src="https://api.iconify.design/lucide:corner-right-down.svg?color=white" width="16" valign="middle"/>
+  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="32"/>  <img src="https://www.vectorlogo.zone/logos/golang/golang-icon.svg" width="42"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="34"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="34"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="32"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="32"/>
+────────────────────────────────────────────────────────
 
-| | |
-|---|---|
-| `Languages` | <img src="https://skillicons.dev/icons?i=js" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=java" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=go" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=html" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css" width="40"/> |
-| `Frameworks & Libraries` | <img src="https://skillicons.dev/icons?i=react" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" width="40"/> |
-| `Databases` | <img src="https://skillicons.dev/icons?i=postgres" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redis" width="40"/> |
-| `Tools & Platforms` | <img src="https://skillicons.dev/icons?i=git" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=docker" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linux" width="40"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=idea" width="40"/> |
+Frameworks & Libraries <img src="https://api.iconify.design/lucide:corner-right-down.svg?color=white" width="18" valign="middle"/>
+  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="32"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="32"/>  <img src="https://cdn.simpleicons.org/express/white" width="32"/>  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="32"/>
+────────────────────────────────────────────────────────
 
-<br>
+Databases <img src="https://api.iconify.design/lucide:corner-right-down.svg?color=white" width="18" valign="middle"/>   
+  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="32"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="32"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="32"/>
+────────────────────────────────────────────────────────
+
+Tools & Platforms <img src="https://api.iconify.design/lucide:corner-right-down.svg?color=white" width="18" valign="middle"/>
+  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="32"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="32"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscodium/vscodium-original.svg" width="30"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="32"/>
+────────────────────────────────────────────────────────
+</pre>
