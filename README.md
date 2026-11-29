@@ -9,10 +9,14 @@ hey, I'm Ankababu
 <pre>
 > whoami
   
-I'm a cse student trying to get better at backend systems and full-stack development.
-I wanna get into low-level programming and inference engineering next.
-Currently poking at CTF challenges for fun.
-Oh, almost forgot, I use Arch btw ;) 
+I'm a cse student who mostly works on the backend, and I like doing full stack too.
+Next, I want to learn how AI models are run and served to real users at scale
+(the serving/platform side of inference engineering).
+
+Most days I'm building something on the side or breaking my setup and fixing it again.
+The rest of my time goes to anime, MMA, e-sports and listening to music.
+
+I use Arch btw ;)
 </pre>
 
 <pre>
